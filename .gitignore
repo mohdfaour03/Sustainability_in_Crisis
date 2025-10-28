@@ -1,0 +1,6 @@
+data/
+artifacts/
+*.keras
+*.npy
+*.pkl
+artifacts
